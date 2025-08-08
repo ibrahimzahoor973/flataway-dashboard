@@ -1,0 +1,10 @@
+npm-debug.log
+.DS_Store
+.vscode/
+.env
+package-lock.json
+build
+.vercel
+/node_modules
+/.next
+dist/
